@@ -15,11 +15,10 @@ export const SITE_CONFIG = {
   contact: {
     phoneDisplay: '0345 823 491',
     phoneHref: 'tel:0345823491',
-    zaloUrl: 'https://zalo.me/0345823491',
-    zaloLabel: 'Zalo Tiệm Nhà Sóc (0345 823 491)',
-    facebookUrl: 'https://facebook.com/tiemnhasoc',
+    facebookUrl: 'https://www.facebook.com/share/1A9ZdsdMdZ/?mibextid=wwXIfr',
     facebookLabel: 'Fanpage Tiệm Nhà Sóc',
-    messengerUrl: 'https://m.me/tiemnhasoc',
+    shopeeFoodUrl: 'https://shopeefood.vn/',
+    shopeeFoodLabel: 'Đặt trên ShopeeFood',
     address: '13/1A Tiền Lân 2, Xã Bà Điểm, TP. Hồ Chí Minh',
     openingHours: '16h30 – 23h00 mỗi ngày',
     googleMapsUrl:
@@ -29,8 +28,7 @@ export const SITE_CONFIG = {
   },
 
   // Kênh đặt hàng mặc định khi bấm nút "Đặt món"
-  // Hỗ trợ: 'zalo' | 'phone' | 'messenger'
-  defaultOrderChannel: 'phone' as 'zalo' | 'phone' | 'messenger',
+  defaultOrderChannel: 'phone' as 'phone' | 'shopeefood',
 
   // Danh sách ưu đãi hiển thị trên trang (Dễ dàng thêm/sửa/ẩn)
   offers: [

@@ -196,7 +196,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               {copied ? (
                 <>
                   <Check className="w-4 h-4 text-sage-dark" />
-                  <span>Đã sao chép đơn! Dán vào Zalo/Messenger để gửi</span>
+                  <span>Đã sao chép nội dung đơn hàng!</span>
                 </>
               ) : (
                 <>

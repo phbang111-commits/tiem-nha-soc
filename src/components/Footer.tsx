@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, MessageCircle, Phone } from 'lucide-react';
+import { Facebook, Phone, ShoppingBag } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { MascotAvatar } from './BrandArt';
 
@@ -68,15 +68,6 @@ export const Footer: React.FC = () => {
             </p>
             <div className="flex flex-wrap gap-2.5">
               <a
-                href={SITE_CONFIG.contact.zaloUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-semibold bg-cream/10 hover:bg-cream/20 px-3.5 py-2 rounded-full transition-colors"
-              >
-                <MessageCircle className="w-3.5 h-3.5" />
-                <span>Zalo</span>
-              </a>
-              <a
                 href={SITE_CONFIG.contact.facebookUrl}
                 target="_blank"
                 rel="noreferrer"
@@ -84,6 +75,15 @@ export const Footer: React.FC = () => {
               >
                 <Facebook className="w-3.5 h-3.5" />
                 <span>Facebook</span>
+              </a>
+              <a
+                href={SITE_CONFIG.contact.shopeeFoodUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold bg-cream/10 hover:bg-cream/20 px-3.5 py-2 rounded-full transition-colors"
+              >
+                <ShoppingBag className="w-3.5 h-3.5" />
+                <span>ShopeeFood</span>
               </a>
               <a
                 href={SITE_CONFIG.contact.phoneHref}

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, ExternalLink, Facebook, MapPin, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Facebook, MapPin, Phone, ShoppingBag } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { BotanicalSprig } from './BrandArt';
 
@@ -85,6 +85,16 @@ export const ContactSection: React.FC = () => {
               >
                 <Facebook className="w-4 h-4" />
                 <span>Facebook</span>
+              </a>
+
+              <a
+                href={contact.shopeeFoodUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 bg-cream hover:bg-caramel-light text-wood font-semibold text-sm px-5 py-2.5 rounded-full border border-wood-soft/40 transition-colors"
+              >
+                <ShoppingBag className="w-4 h-4" />
+                <span>ShopeeFood</span>
               </a>
             </div>
           </div>
