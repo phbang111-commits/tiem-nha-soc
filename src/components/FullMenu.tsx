@@ -8,7 +8,6 @@ import {
   getCategoryLabel,
 } from '../data/menu';
 import { CategoryId, MenuItem } from '../types/menu';
-import { BotanicalSprig } from './BrandArt';
 
 interface FullMenuProps {
   onSelectProduct: (item: MenuItem) => void;
@@ -45,17 +44,9 @@ export const FullMenu: React.FC<FullMenuProps> = ({ onSelectProduct }) => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-2 text-sage-dark font-semibold text-sm mb-2">
-            <BotanicalSprig className="w-5 h-4" />
-            <span>Bảng giá niêm yết tại xe</span>
-          </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-wood tracking-tight">
             Thực Đơn Tiệm Nhà Sóc
           </h2>
-          <p className="text-wood/75 mt-3 text-sm sm:text-base">
-            Chọn danh mục yêu thích bên dưới. Lưu ý: <strong>Soda</strong> và{' '}
-            <strong>Matcha Latte</strong> chỉ phục vụ size 700ml.
-          </p>
         </div>
 
         {/* Filter & Search Bar */}
