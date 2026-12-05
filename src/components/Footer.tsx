@@ -39,13 +39,13 @@ export const Footer: React.FC = () => {
                 </a>
               </li>
               <li>
-                <a href="#thuc-don" className="hover:text-caramel transition-colors">
-                  Thực đơn
+                <a href="#ve-nha-soc" className="hover:text-caramel transition-colors">
+                  Về Nhà Sóc
                 </a>
               </li>
               <li>
-                <a href="#ve-nha-soc" className="hover:text-caramel transition-colors">
-                  Về Nhà Sóc
+                <a href="#thuc-don" className="hover:text-caramel transition-colors">
+                  Thực đơn
                 </a>
               </li>
               <li>

@@ -57,9 +57,9 @@ export default function App() {
 
       <main className="flex-1">
         <Hero onOrderNow={() => setCartOpen(true)} />
+        <BrandStory />
         <FeaturedMenu onSelectProduct={setSelectedProduct} />
         <FullMenu onSelectProduct={setSelectedProduct} />
-        <BrandStory />
         <OffersSection />
         <ContactSection />
       </main>
