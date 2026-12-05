@@ -39,12 +39,16 @@ export const Header: React.FC<HeaderProps> = ({ cartCount, onOpenCart }) => {
         </a>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-7" aria-label="Điều hướng chính">
-          {NAV_LINKS.map((link) => (
+        <nav className="hidden md:flex items-center gap-2 lg:gap-3" aria-label="Điều hướng chính">
+          {NAV_LINKS.map((link, idx) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-semibold text-wood/85 hover:text-sage-dark transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-md px-1 py-0.5"
+              className={`text-sm font-semibold px-4 py-2 rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage ${
+                idx === 0
+                  ? 'bg-sage-light text-wood shadow-xs'
+                  : 'text-wood/85 hover:text-wood hover:bg-caramel-light/70'
+              }`}
             >
               {link.label}
             </a>
