@@ -46,16 +46,16 @@ export const MascotAvatar: React.FC<{ size?: 'sm' | 'md' | 'lg'; className?: str
   className = '',
 }) => {
   const sizeClass =
-    size === 'sm' ? 'w-10 h-10' : size === 'lg' ? 'w-20 h-20' : 'w-12 h-12';
+    size === 'sm' ? 'w-9 h-9' : size === 'lg' ? 'w-16 h-16' : 'w-11 h-11';
 
   return (
     <div
-      className={`${sizeClass} rounded-full overflow-hidden border-2 border-caramel bg-cream shadow-sm shrink-0 ${className}`}
+      className={`${sizeClass} rounded-full overflow-hidden bg-[#FFF6E5] shadow-xs shrink-0 ${className}`}
     >
       <img
         src="/images/mascot-soc.jpg"
-        alt="Linh vật bé Sóc – Tiệm Nhà Sóc"
-        className="w-full h-full object-cover"
+        alt="Logo Trà Sữa Nhà Sóc"
+        className="w-full h-full object-contain"
       />
     </div>
   );
