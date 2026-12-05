@@ -1,0 +1,112 @@
+import React from 'react';
+import { Citrus, Coffee, HeartHandshake, Smile } from 'lucide-react';
+import { STORY_IMAGE } from '../data/menu';
+import { BotanicalSprig, MascotAvatar } from './BrandArt';
+
+const HIGHLIGHTS = [
+  {
+    icon: Citrus,
+    title: 'Trái cây tươi mát',
+    description:
+      'Những ly trà xoài chanh dây, mãng cầu, dâu, vải, quýt tươi được chuẩn bị gọn gàng để giữ vị thanh mát tự nhiên.',
+  },
+  {
+    icon: Coffee,
+    title: 'Thực đơn phong phú',
+    description:
+      'Đủ lựa chọn từ trà trái cây, trà sữa 700ml & 1 Lít, matcha latte, hồng trà, soda, sữa chua đến 15 loại topping.',
+  },
+  {
+    icon: Smile,
+    title: 'Dễ uống mỗi ngày',
+    description:
+      'Hương vị hài hòa, giá cả gần gũi chỉ từ 17.000đ, hợp gu học sinh, sinh viên và dân văn phòng.',
+  },
+  {
+    icon: HeartHandshake,
+    title: 'Phục vụ thân thiện',
+    description:
+      'Từng ly nước được pha chế cẩn thận theo đúng độ ngọt, lượng đá bạn thích với nụ cười ấm áp tại xe trà Nhà Sóc.',
+  },
+];
+
+export const BrandStory: React.FC = () => {
+  return (
+    <section
+      id="ve-nha-soc"
+      className="py-16 sm:py-24 bg-caramel-light/40 border-y border-wood-soft/15"
+    >
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        {/* Story Split */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="lg:col-span-5 relative">
+            <div className="rounded-[2rem] overflow-hidden border-4 border-cream shadow-soft bg-caramel-light">
+              <img
+                src={STORY_IMAGE}
+                alt="Không gian pha chế ấm áp của Tiệm Nhà Sóc"
+                loading="lazy"
+                className="w-full h-[320px] sm:h-[380px] object-cover"
+              />
+            </div>
+
+            <div className="absolute -bottom-5 -right-3 sm:right-5 bg-cream border border-caramel rounded-2xl p-3.5 shadow-card flex items-center gap-3">
+              <MascotAvatar size="sm" />
+              <div>
+                <p className="text-xs font-extrabold text-wood">Tiệm Nhà Sóc</p>
+                <p className="text-[11px] text-sage-dark font-semibold">
+                  Tươi ngon mỗi ngày
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="lg:col-span-7 space-y-5">
+            <div className="inline-flex items-center gap-2 text-sage-dark font-semibold text-sm">
+              <BotanicalSprig className="w-5 h-4" />
+              <span>Câu chuyện thương hiệu</span>
+            </div>
+
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-wood tracking-tight leading-tight">
+              Góc nhỏ mát lành mang tên Nhà Sóc
+            </h2>
+
+            <div className="space-y-4 text-wood/80 leading-relaxed text-sm sm:text-base">
+              <p>
+                <strong>Tiệm Nhà Sóc</strong> bắt đầu từ mong muốn thật giản dị: tạo nên một
+                xe trà – trà sữa nhỏ xinh, gần gũi, nơi ai ghé qua giữa ngày nắng cũng tìm thấy
+                một ly nước mát lành, tròn vị và giá cả nhẹ nhàng.
+              </p>
+              <p>
+                Dù là buổi trưa cần một ly <em>Trà xoài chanh dây</em> chua ngọt giải khát,
+                buổi chiều muốn nhâm nhi <em>Trà sữa truyền thống full topping</em> cùng bạn bè,
+                hay một chút béo dịu từ <em>Matcha latte kem muối</em>, Nhà Sóc luôn chăm chút
+                từng công đoạn để bạn thưởng thức trọn vẹn nhất.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Brand Highlights */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-4">
+          {HIGHLIGHTS.map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className="paper-surface rounded-3xl p-6 shadow-card hover:-translate-y-0.5 transition-transform"
+              >
+                <div className="w-11 h-11 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-4">
+                  <Icon className="w-5 h-5" />
+                </div>
+                <h3 className="text-base font-extrabold text-wood">{item.title}</h3>
+                <p className="text-sm text-wood/75 mt-2 leading-relaxed">
+                  {item.description}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </section>
+  );
+};
