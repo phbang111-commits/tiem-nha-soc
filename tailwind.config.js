@@ -5,22 +5,25 @@ export default {
     extend: {
       colors: {
         cream: {
-          DEFAULT: '#FFFFFF',
-          dark: '#F7F5F2',
+          DEFAULT: '#FCF9F5',
+          dark: '#F4EAE0',
         },
         wood: {
-          DEFAULT: '#5A3922',
-          deep: '#3E2514',
-          soft: '#947864',
+          DEFAULT: '#2C1A0E',
+          deep: '#1F1209',
+          soft: '#6B5647',
         },
         sage: {
-          DEFAULT: '#6B442A',
-          dark: '#4D2F1C',
-          light: '#F3EEE8',
+          DEFAULT: '#6B3F1D',
+          dark: '#4F2C12',
+          light: '#F3E7DA',
         },
         caramel: {
-          DEFAULT: '#E6DDD3',
-          light: '#F6F3EF',
+          DEFAULT: '#EBD6C0',
+          light: '#F6ECE1',
+        },
+        price: {
+          DEFAULT: '#B8651B',
         },
       },
       fontFamily: {

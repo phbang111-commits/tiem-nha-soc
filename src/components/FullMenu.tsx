@@ -141,15 +141,15 @@ export const FullMenu: React.FC<FullMenuProps> = ({ onSelectProduct }) => {
 
                   <div className="mt-2 flex items-end justify-between gap-2">
                     <div>
-                      <p className="text-base font-extrabold text-wood">
+                      <p className="text-base font-extrabold text-price">
                         {formatVnd(item.price700ml)}
                         <span className="text-xs font-medium text-wood-soft ml-1">
                           / 700ml
                         </span>
                       </p>
                       {item.price1L && (
-                        <p className="text-xs font-semibold text-sage-dark">
-                          1 Lít: {formatVnd(item.price1L)}
+                        <p className="text-xs font-semibold text-wood-soft">
+                          1 Lít: <span className="text-price font-bold">{formatVnd(item.price1L)}</span>
                         </p>
                       )}
                     </div>
@@ -157,7 +157,7 @@ export const FullMenu: React.FC<FullMenuProps> = ({ onSelectProduct }) => {
                     <button
                       type="button"
                       onClick={() => onSelectProduct(item)}
-                      className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-sage hover:bg-sage-dark text-cream transition-colors shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                      className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-sage hover:bg-sage-dark text-white transition-colors shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
                       aria-label={`Chọn ${item.name}`}
                     >
                       <Plus className="w-4 h-4" />
@@ -195,7 +195,7 @@ export const FullMenu: React.FC<FullMenuProps> = ({ onSelectProduct }) => {
                   <p className="text-sm font-bold text-wood leading-snug">
                     {topping.name}
                   </p>
-                  <p className="text-base font-extrabold text-sage-dark mt-1.5">
+                  <p className="text-base font-extrabold text-price mt-1.5">
                     {formatVnd(topping.price)}
                     {topping.unit && (
                       <span className="text-xs font-medium text-wood-soft">

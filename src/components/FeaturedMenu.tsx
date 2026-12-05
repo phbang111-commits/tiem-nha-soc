@@ -38,9 +38,9 @@ export const FeaturedMenu: React.FC<FeaturedMenuProps> = ({ onSelectProduct }) =
           {featuredItems.map((item) => (
             <article
               key={item.id}
-              className="group paper-surface rounded-3xl overflow-hidden shadow-card hover:shadow-soft transition-all flex flex-col"
+              className="group paper-surface rounded-2xl overflow-hidden shadow-card hover:shadow-soft transition-all flex flex-col"
             >
-              <div className="relative h-56 overflow-hidden bg-caramel-light">
+              <div className="relative h-56 overflow-hidden bg-gradient-to-br from-[#F3DEC7] to-[#DFB995]">
                 <img
                   src={item.image}
                   alt={item.name}
@@ -48,30 +48,30 @@ export const FeaturedMenu: React.FC<FeaturedMenuProps> = ({ onSelectProduct }) =
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 {item.badge && (
-                  <span className="absolute top-3.5 left-3.5 bg-cream/95 text-wood text-xs font-bold px-3 py-1 rounded-full border border-wood-soft/30">
+                  <span className="absolute top-3 left-3 bg-white/95 text-wood text-xs font-bold px-3 py-1 rounded-full shadow-xs">
                     {item.badge}
                   </span>
                 )}
+                <span className="absolute bottom-3 right-3 bg-[#5C361A]/90 text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                  {getCategoryLabel(item.category)}
+                </span>
               </div>
 
-              <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div className="p-5 flex-1 flex flex-col justify-between gap-4 bg-white">
                 <div>
-                  <span className="text-xs font-semibold text-sage-dark">
-                    {getCategoryLabel(item.category)}
-                  </span>
-                  <h3 className="text-lg font-bold text-wood mt-1 leading-snug">
+                  <h3 className="text-lg font-extrabold text-wood leading-snug">
                     {item.name}
                   </h3>
                   {item.shortDesc && (
-                    <p className="text-sm text-wood/75 mt-1.5 leading-relaxed">
+                    <p className="text-sm text-wood-soft mt-1.5 leading-relaxed">
                       {item.shortDesc}
                     </p>
                   )}
                 </div>
 
-                <div className="flex items-end justify-between gap-3 pt-3 border-t border-wood-soft/15">
+                <div className="flex items-end justify-between gap-3 pt-3 border-t border-[#F0E6DC]">
                   <div>
-                    <p className="text-lg font-extrabold text-wood">
+                    <p className="text-lg font-extrabold text-price">
                       {formatVnd(item.price700ml)}
                     </p>
                     <p className="text-xs text-wood-soft">
@@ -84,10 +84,10 @@ export const FeaturedMenu: React.FC<FeaturedMenuProps> = ({ onSelectProduct }) =
                   <button
                     type="button"
                     onClick={() => onSelectProduct(item)}
-                    className="inline-flex items-center gap-1.5 bg-sage hover:bg-sage-dark text-cream text-sm font-semibold px-4 py-2.5 rounded-full transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
+                    className="inline-flex items-center gap-1.5 bg-sage hover:bg-sage-dark text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sage"
                   >
                     <Plus className="w-4 h-4" />
-                    <span>Chọn món</span>
+                    <span>Thêm vào giỏ</span>
                   </button>
                 </div>
               </div>

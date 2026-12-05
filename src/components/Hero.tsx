@@ -33,63 +33,71 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
       </div>
 
       {/* Overlapping Welcome & CTA Bar */}
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-7 sm:-mt-10 relative z-20 pb-14 sm:pb-16">
-        <div className="paper-surface rounded-3xl p-6 sm:p-8 shadow-soft border border-caramel/80">
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div className="space-y-2.5 max-w-2xl">
-              <div className="inline-flex items-center gap-2 bg-sage-light/85 border border-sage/25 px-3.5 py-1 rounded-full">
+      <div className="bg-gradient-to-br from-[#FAF4EB] via-[#F4E3CE] to-[#EED6BC] pb-14 sm:pb-16 pt-8 sm:pt-10 border-b border-caramel">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            {/* Left Heading + White Promo Callout */}
+            <div className="lg:col-span-7 space-y-4">
+              <div className="inline-flex items-center gap-2 bg-[#E8DACB] px-3.5 py-1.5 rounded-full">
                 <BotanicalSprig className="w-4 h-3.5" />
-                <span className="text-xs font-bold text-sage-dark">
+                <span className="text-xs font-bold text-wood">
                   {SITE_CONFIG.tagline}
                 </span>
-                <Sparkles className="w-3.5 h-3.5 text-sage-dark" />
+                <Sparkles className="w-3.5 h-3.5 text-sage" />
               </div>
 
-              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-wood tracking-tight leading-tight">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-wood tracking-tight leading-tight">
                 {SITE_CONFIG.heroHeadline}
               </h1>
 
-              <p className="text-sm sm:text-base text-wood/80 leading-relaxed">
+              <p className="text-sm sm:text-base text-wood-soft leading-relaxed">
                 {SITE_CONFIG.heroSubheadline}
               </p>
+
+              {/* White Highlight Strip with dark brown left accent (matching reference style) */}
+              <div className="bg-white rounded-2xl p-4 border border-caramel border-l-4 border-l-sage shadow-card flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p className="text-sm font-extrabold text-wood">
+                    Giá dễ thương chỉ từ 17.000đ – 37.000đ
+                  </p>
+                  <p className="text-xs text-wood-soft mt-0.5">
+                    40+ món trà trái cây tươi, trà sữa 700ml &amp; 1 Lít, cùng 15 loại topping.
+                  </p>
+                </div>
+                <a
+                  href="#thuc-don"
+                  className="inline-flex items-center gap-1.5 bg-sage hover:bg-sage-dark text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-colors"
+                >
+                  <span>Xem thực đơn</span>
+                  <ArrowDownRight className="w-4 h-4" />
+                </a>
+              </div>
             </div>
 
-            <div className="flex flex-wrap sm:flex-nowrap lg:flex-col items-stretch gap-3 shrink-0">
-              <a
-                href="#thuc-don"
-                className="inline-flex items-center justify-center gap-2 bg-sage hover:bg-sage-dark text-cream font-semibold text-sm sm:text-base px-6 py-3.5 rounded-full shadow-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-sage"
-              >
-                <span>Khám phá thực đơn</span>
-                <ArrowDownRight className="w-4 h-4" />
-              </a>
+            {/* Right Dark Espresso Card (matching reference style) */}
+            <div className="lg:col-span-5 bg-[#5C361A] text-white rounded-3xl p-6 shadow-soft space-y-4">
+              <div className="bg-white/10 rounded-2xl p-4 text-center space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#EBD6C0]">
+                  Tiệm Nhà Sóc
+                </p>
+                <p className="text-lg font-extrabold text-white">
+                  Trà Trái Cây Tươi &amp; Trà Sữa
+                </p>
+              </div>
+
+              <div className="flex flex-wrap justify-center gap-2 text-xs font-semibold">
+                <span className="bg-white/15 px-3 py-1.5 rounded-full">Size 700ml &amp; 1 Lít</span>
+                <span className="bg-white/15 px-3 py-1.5 rounded-full">15 loại Topping</span>
+                <span className="bg-white/15 px-3 py-1.5 rounded-full">Pha mới mỗi ly</span>
+              </div>
 
               <button
                 type="button"
                 onClick={onOrderNow}
-                className="inline-flex items-center justify-center gap-2 bg-cream hover:bg-caramel-light text-wood font-semibold text-sm sm:text-base px-6 py-3.5 rounded-full border-2 border-wood-soft/45 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-wood"
+                className="w-full bg-white hover:bg-[#F6ECE1] text-[#5C361A] font-bold text-sm py-3 px-5 rounded-xl transition-colors"
               >
-                <span>Đặt món ngay</span>
+                Đặt món ngay
               </button>
-            </div>
-          </div>
-
-          {/* Quick Trust Strip */}
-          <div className="mt-6 pt-5 border-t border-wood-soft/15 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-            <div className="bg-cream-dark/50 rounded-2xl py-2.5 px-3">
-              <p className="text-sm sm:text-base font-extrabold text-wood">40+ món</p>
-              <p className="text-xs text-wood-soft">Trà tươi, Trà sữa, Matcha</p>
-            </div>
-            <div className="bg-cream-dark/50 rounded-2xl py-2.5 px-3">
-              <p className="text-sm sm:text-base font-extrabold text-wood">17k – 37k</p>
-              <p className="text-xs text-wood-soft">Giá dễ thương mỗi ngày</p>
-            </div>
-            <div className="bg-cream-dark/50 rounded-2xl py-2.5 px-3">
-              <p className="text-sm sm:text-base font-extrabold text-wood">700ml &amp; 1 Lít</p>
-              <p className="text-xs text-wood-soft">Uống đã khát cực hời</p>
-            </div>
-            <div className="bg-cream-dark/50 rounded-2xl py-2.5 px-3">
-              <p className="text-sm sm:text-base font-extrabold text-wood">15 Topping</p>
-              <p className="text-xs text-wood-soft">Chỉ từ 5.000đ / phần</p>
             </div>
           </div>
         </div>

@@ -5,19 +5,19 @@
 @layer base {
   html {
     font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-    background-color: #ffffff;
-    color: #5a3922;
+    background-color: #fcf9f5;
+    color: #2c1a0e;
     scroll-behavior: smooth;
   }
 
   body {
-    background-color: #ffffff;
+    background-color: #fcf9f5;
   }
 }
 
 @layer utilities {
   .paper-surface {
-    background-color: #f3ece4;
-    border: 1px solid rgba(90, 57, 34, 0.16);
+    background-color: #ffffff;
+    border: 1px solid #eadfd4;
   }
 }
