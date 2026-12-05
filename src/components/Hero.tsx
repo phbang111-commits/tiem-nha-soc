@@ -74,10 +74,10 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
               </div>
             </div>
 
-            {/* Right Dark Espresso Card (matching reference style) */}
-            <div className="lg:col-span-5 bg-[#5C361A] text-white rounded-3xl p-6 shadow-soft space-y-4">
-              <div className="bg-white/10 rounded-2xl p-4 text-center space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-[#EBD6C0]">
+            {/* Right Sage Green Card */}
+            <div className="lg:col-span-5 bg-sage-dark text-white rounded-3xl p-6 shadow-soft space-y-4">
+              <div className="bg-white/12 rounded-2xl p-4 text-center space-y-1">
+                <p className="text-xs font-semibold uppercase tracking-wider text-sage-light">
                   Tiệm Nhà Sóc
                 </p>
                 <p className="text-lg font-extrabold text-white">
@@ -94,7 +94,7 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
               <button
                 type="button"
                 onClick={onOrderNow}
-                className="w-full bg-white hover:bg-[#F6ECE1] text-[#5C361A] font-bold text-sm py-3 px-5 rounded-xl transition-colors"
+                className="w-full bg-white hover:bg-sage-light text-sage-dark font-bold text-sm py-3 px-5 rounded-xl transition-colors"
               >
                 Đặt món ngay
               </button>
