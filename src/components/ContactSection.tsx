@@ -9,7 +9,7 @@ export const ContactSection: React.FC = () => {
   return (
     <section
       id="lien-he"
-      className="py-16 sm:py-24 bg-caramel-light/50 border-t border-wood-soft/20"
+      className="py-16 sm:py-24 bg-white border-t border-wood-soft/15"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
@@ -92,7 +92,7 @@ export const ContactSection: React.FC = () => {
           </div>
 
           {/* Right: Google Maps Placeholder Card */}
-          <div className="lg:col-span-6 paper-surface rounded-3xl p-7 sm:p-9 shadow-card flex flex-col justify-between gap-6 bg-gradient-to-br from-cream to-caramel-light/60">
+          <div className="lg:col-span-6 paper-surface rounded-3xl p-7 sm:p-9 shadow-card flex flex-col justify-between gap-6">
             <div className="space-y-3">
               <span className="inline-block text-xs font-bold uppercase tracking-wider text-sage-dark bg-sage-light px-3 py-1 rounded-full">
                 Bản đồ chỉ đường

@@ -12,7 +12,7 @@ export const FeaturedMenu: React.FC<FeaturedMenuProps> = ({ onSelectProduct }) =
   const featuredItems = MENU_ITEMS.filter((item) => item.featured);
 
   return (
-    <section className="py-16 sm:py-20 bg-caramel-light/45 border-y border-wood-soft/15">
+    <section className="py-16 sm:py-20 bg-white border-y border-wood-soft/15">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">

@@ -17,7 +17,7 @@
 
 @layer utilities {
   .paper-surface {
-    background-color: #ffffff;
-    border: 1px solid rgba(90, 57, 34, 0.14);
+    background-color: #f3ece4;
+    border: 1px solid rgba(90, 57, 34, 0.16);
   }
 }
