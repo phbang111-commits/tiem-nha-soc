@@ -12,22 +12,22 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
   return (
     <section id="trang-chu" className="relative overflow-hidden">
       {/* Full-width Flagship Banner right below Header */}
-      <div className="relative w-full bg-[#F6EFE0] border-b border-wood-soft/20 py-2 sm:py-3">
-        <div className="max-w-4xl mx-auto relative flex justify-center">
+      <div className="relative w-full bg-[#F6EFE0] border-b border-wood-soft/20">
+        <div className="max-w-6xl mx-auto relative">
           {/* Soft side fades so the banner blends seamlessly across wide screens */}
           <div
-            className="hidden md:block pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#F6EFE0] to-transparent z-10"
+            className="hidden xl:block pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#F6EFE0] to-transparent z-10"
             aria-hidden="true"
           />
           <div
-            className="hidden md:block pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#F6EFE0] to-transparent z-10"
+            className="hidden xl:block pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#F6EFE0] to-transparent z-10"
             aria-hidden="true"
           />
 
           <img
             src={HERO_IMAGE}
             alt="Banner chính thức Trà trái cây tươi Nhà Sóc — Tươi ngon mỗi ngày, uống là mê!"
-            className="h-auto max-h-[340px] sm:max-h-[400px] lg:max-h-[430px] w-auto max-w-full object-contain block mx-auto"
+            className="w-full max-h-[380px] object-contain sm:object-cover object-center block mx-auto"
           />
         </div>
       </div>
