@@ -69,18 +69,17 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
 
           {/* Right Photography */}
           <div className="lg:col-span-6 relative">
-            <div className="relative rounded-[2rem] overflow-hidden border-4 border-caramel/70 shadow-soft bg-caramel-light">
+            <div className="relative rounded-[2rem] overflow-hidden border-4 border-caramel/75 shadow-soft bg-[#FBF4E4]">
               <img
                 src={HERO_IMAGE}
-                alt="Các món trà trái cây tươi, trà sữa trân châu đường đen và matcha latte tại Tiệm Nhà Sóc"
-                className="w-full h-[340px] sm:h-[440px] lg:h-[480px] object-cover"
+                alt="Banner Trà trái cây tươi Nhà Sóc cùng các món trà trái cây, trà sữa trân châu đường đen và linh vật bé Sóc"
+                className="w-full h-auto block"
               />
-              {/* Subtle warm bottom badge */}
-              <div className="absolute bottom-4 left-4 right-4 sm:right-auto bg-cream/95 backdrop-blur-sm border border-wood-soft/25 rounded-2xl px-4 py-3 shadow-card">
+              <div className="bg-cream/95 border-t border-wood-soft/20 px-5 py-3 flex items-center justify-between gap-3">
                 <p className="text-xs font-semibold uppercase tracking-wider text-sage-dark">
                   Thực đơn mỗi ngày
                 </p>
-                <p className="text-sm sm:text-base font-bold text-wood mt-0.5">
+                <p className="text-xs sm:text-sm font-bold text-wood">
                   Giá dễ thương chỉ từ 17.000đ – 37.000đ
                 </p>
               </div>
