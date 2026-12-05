@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Phone, ShoppingBag, Trash2, X } from 'lucide-react';
+import { Check, ShoppingBag, Trash2, X } from 'lucide-react';
 import { formatVnd } from '../data/menu';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { CartItem } from '../types/menu';
@@ -191,12 +191,12 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
             <button
               type="button"
               onClick={handleCopyOrder}
-              className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-full border border-wood-soft/40 bg-white hover:bg-caramel-light text-wood text-xs sm:text-sm font-semibold transition-colors"
+              className="w-full inline-flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-sage hover:bg-sage-dark text-white text-sm font-bold transition-colors"
             >
               {copied ? (
                 <>
-                  <Check className="w-4 h-4 text-sage-dark" />
-                  <span>Đã lưu đơn hàng! Gọi ngay để xác nhận</span>
+                  <Check className="w-4 h-4" />
+                  <span>Đã đặt hàng!</span>
                 </>
               ) : (
                 <>
@@ -206,14 +206,6 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               )}
             </button>
           )}
-
-          <a
-            href={SITE_CONFIG.contact.phoneHref}
-            className="w-full inline-flex items-center justify-center gap-2 bg-sage hover:bg-sage-dark text-white font-bold text-sm py-3 px-4 rounded-full transition-colors"
-          >
-            <Phone className="w-4 h-4" />
-            <span>Gọi đặt món: {SITE_CONFIG.contact.phoneDisplay}</span>
-          </a>
 
           <p className="text-[11px] text-center text-wood-soft">
             Hotline đặt nhanh: <strong>{SITE_CONFIG.contact.phoneDisplay}</strong> ({SITE_CONFIG.contact.openingHours})
