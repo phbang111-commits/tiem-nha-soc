@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Copy, Phone, ShoppingBag, Trash2, X } from 'lucide-react';
+import { Check, Phone, ShoppingBag, Trash2, X } from 'lucide-react';
 import { formatVnd } from '../data/menu';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { CartItem } from '../types/menu';
@@ -196,12 +196,12 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               {copied ? (
                 <>
                   <Check className="w-4 h-4 text-sage-dark" />
-                  <span>Đã sao chép nội dung đơn hàng!</span>
+                  <span>Đã lưu đơn hàng! Gọi ngay để xác nhận</span>
                 </>
               ) : (
                 <>
-                  <Copy className="w-4 h-4" />
-                  <span>Sao chép nội dung đơn hàng</span>
+                  <ShoppingBag className="w-4 h-4" />
+                  <span>Đặt hàng</span>
                 </>
               )}
             </button>
