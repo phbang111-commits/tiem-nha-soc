@@ -14,9 +14,9 @@ export default {
           soft: '#6B5647',
         },
         sage: {
-          DEFAULT: '#89966A',
-          dark: '#6E7B52',
-          light: '#E9EFE0',
+          DEFAULT: '#6B3F1D',
+          dark: '#4F2C12',
+          light: '#F3E7DA',
         },
         caramel: {
           DEFAULT: '#EBD6C0',

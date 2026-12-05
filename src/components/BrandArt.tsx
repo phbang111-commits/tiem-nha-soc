@@ -10,31 +10,31 @@ export const BotanicalSprig: React.FC<{ className?: string }> = ({ className = '
   >
     <path
       d="M4 18C10 17 18 13 30 5"
-      stroke="#89966A"
+      stroke="#6B3F1D"
       strokeWidth="1.6"
       strokeLinecap="round"
     />
     <path
       d="M12 15C10 10 13 6 18 7C17 12 15 14 12 15Z"
-      fill="#89966A"
-      fillOpacity="0.28"
-      stroke="#89966A"
+      fill="#6B3F1D"
+      fillOpacity="0.24"
+      stroke="#6B3F1D"
       strokeWidth="1.3"
       strokeLinejoin="round"
     />
     <path
       d="M20 11C23 14 27 14 29 10C25 8 22 9 20 11Z"
-      fill="#89966A"
-      fillOpacity="0.28"
-      stroke="#89966A"
+      fill="#6B3F1D"
+      fillOpacity="0.24"
+      stroke="#6B3F1D"
       strokeWidth="1.3"
       strokeLinejoin="round"
     />
     <path
       d="M23 9C22 5 25 2 29 3C28 7 26 8 23 9Z"
-      fill="#89966A"
-      fillOpacity="0.35"
-      stroke="#89966A"
+      fill="#6B3F1D"
+      fillOpacity="0.3"
+      stroke="#6B3F1D"
       strokeWidth="1.3"
       strokeLinejoin="round"
     />
