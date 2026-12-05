@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Copy, MessageCircle, Phone, ShoppingBag, Trash2, X } from 'lucide-react';
+import { Check, Copy, Phone, ShoppingBag, Trash2, X } from 'lucide-react';
 import { formatVnd } from '../data/menu';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { CartItem } from '../types/menu';
@@ -58,13 +58,6 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
       setCopied(false);
     }
   };
-
-  const primaryOrderHref =
-    SITE_CONFIG.defaultOrderChannel === 'phone'
-      ? SITE_CONFIG.contact.phoneHref
-      : SITE_CONFIG.defaultOrderChannel === 'messenger'
-      ? SITE_CONFIG.contact.messengerUrl
-      : SITE_CONFIG.contact.zaloUrl;
 
   return (
     <div
@@ -214,28 +207,16 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
             </button>
           )}
 
-          <div className="grid grid-cols-2 gap-2.5">
-            <a
-              href={primaryOrderHref}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center justify-center gap-2 bg-sage hover:bg-sage-dark text-cream font-bold text-sm py-3 px-4 rounded-full transition-colors"
-            >
-              <MessageCircle className="w-4 h-4" />
-              <span>Gửi qua Zalo</span>
-            </a>
-
-            <a
-              href={SITE_CONFIG.contact.phoneHref}
-              className="inline-flex items-center justify-center gap-2 bg-wood hover:bg-wood-deep text-cream font-bold text-sm py-3 px-4 rounded-full transition-colors"
-            >
-              <Phone className="w-4 h-4" />
-              <span>Gọi đặt món</span>
-            </a>
-          </div>
+          <a
+            href={SITE_CONFIG.contact.phoneHref}
+            className="w-full inline-flex items-center justify-center gap-2 bg-sage hover:bg-sage-dark text-white font-bold text-sm py-3 px-4 rounded-full transition-colors"
+          >
+            <Phone className="w-4 h-4" />
+            <span>Gọi đặt món: {SITE_CONFIG.contact.phoneDisplay}</span>
+          </a>
 
           <p className="text-[11px] text-center text-wood-soft">
-            Hotline / Zalo đặt nhanh: <strong>{SITE_CONFIG.contact.phoneDisplay}</strong> ({SITE_CONFIG.contact.openingHours})
+            Hotline đặt nhanh: <strong>{SITE_CONFIG.contact.phoneDisplay}</strong> ({SITE_CONFIG.contact.openingHours})
           </p>
         </div>
       </div>

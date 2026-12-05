@@ -30,7 +30,7 @@ export const SITE_CONFIG = {
 
   // Kênh đặt hàng mặc định khi bấm nút "Đặt món"
   // Hỗ trợ: 'zalo' | 'phone' | 'messenger'
-  defaultOrderChannel: 'zalo' as 'zalo' | 'phone' | 'messenger',
+  defaultOrderChannel: 'phone' as 'zalo' | 'phone' | 'messenger',
 
   // Danh sách ưu đãi hiển thị trên trang (Dễ dàng thêm/sửa/ẩn)
   offers: [

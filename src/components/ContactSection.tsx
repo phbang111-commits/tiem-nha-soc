@@ -1,5 +1,5 @@
 import React from 'react';
-import { Clock, ExternalLink, Facebook, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Facebook, MapPin, Phone } from 'lucide-react';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { BotanicalSprig } from './BrandArt';
 
@@ -70,13 +70,11 @@ export const ContactSection: React.FC = () => {
             {/* Social / Order Links */}
             <div className="pt-4 border-t border-wood-soft/15 flex flex-wrap gap-3">
               <a
-                href={contact.zaloUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 bg-sage hover:bg-sage-dark text-cream font-semibold text-sm px-5 py-2.5 rounded-full transition-colors"
+                href={contact.phoneHref}
+                className="inline-flex items-center gap-2 bg-sage hover:bg-sage-dark text-white font-semibold text-sm px-5 py-2.5 rounded-full transition-colors"
               >
-                <MessageCircle className="w-4 h-4" />
-                <span>Nhắn Zalo đặt món</span>
+                <Phone className="w-4 h-4" />
+                <span>Gọi đặt món: {contact.phoneDisplay}</span>
               </a>
 
               <a
