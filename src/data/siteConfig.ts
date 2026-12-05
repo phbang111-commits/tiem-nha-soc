@@ -11,19 +11,21 @@ export const SITE_CONFIG = {
   heroSubheadline:
     'Từ những ly trà trái cây tươi mát lành đến trà sữa béo thơm, matcha thanh dịu — Nhà Sóc pha chế tỉ mỉ mỗi ngày để bạn nạp lại năng lượng ngọt ngào.',
 
-  // Thông tin liên hệ (Điền thông tin thật của quán vào đây)
+  // Thông tin liên hệ chính thức của Tiệm Nhà Sóc
   contact: {
-    phoneDisplay: '09XX XXX XXX (Cập nhật số điện thoại)',
-    phoneHref: 'tel:0900000000',
-    zaloUrl: 'https://zalo.me/0900000000',
-    zaloLabel: 'Zalo Tiệm Nhà Sóc (Cập nhật link Zalo)',
+    phoneDisplay: '0345 823 491',
+    phoneHref: 'tel:0345823491',
+    zaloUrl: 'https://zalo.me/0345823491',
+    zaloLabel: 'Zalo Tiệm Nhà Sóc (0345 823 491)',
     facebookUrl: 'https://facebook.com/tiemnhasoc',
-    facebookLabel: 'Fanpage Tiệm Nhà Sóc (Cập nhật link Facebook)',
+    facebookLabel: 'Fanpage Tiệm Nhà Sóc',
     messengerUrl: 'https://m.me/tiemnhasoc',
-    address: '[Cập nhật địa chỉ xe trà – ví dụ: Số ..., Đường ..., Quận ..., TP. ...]',
-    openingHours: '[Cập nhật giờ mở cửa – ví dụ: 08:00 – 22:00 mỗi ngày]',
-    googleMapsUrl: 'https://maps.google.com/?q=Tiem+Nha+Soc',
-    googleMapsEmbedNote: 'Chủ quán dán link Google Maps thật của xe trà vào src/data/siteConfig.ts',
+    address: '13/1A Tiền Lân 2, Xã Bà Điểm, TP. Hồ Chí Minh',
+    openingHours: '16h30 – 23h00 mỗi ngày',
+    googleMapsUrl:
+      'https://www.google.com/maps/search/?api=1&query=13%2F1A+Ti%E1%BB%81n+L%C3%A2n+2%2C+X%C3%A3+B%C3%A0+%C4%90i%E1%BB%83m%2C+TP.+H%E1%BB%93+Ch%C3%AD+Minh',
+    googleMapsEmbedUrl:
+      'https://www.google.com/maps?q=13%2F1A+Ti%E1%BB%81n+L%C3%A2n+2%2C+X%C3%A3+B%C3%A0+%C4%90i%E1%BB%83m%2C+TP.+H%E1%BB%93+Ch%C3%AD+Minh&output=embed',
   },
 
   // Kênh đặt hàng mặc định khi bấm nút "Đặt món"

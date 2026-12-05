@@ -91,39 +91,38 @@ export const ContactSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Right: Google Maps Placeholder Card */}
-          <div className="lg:col-span-6 paper-surface rounded-3xl p-7 sm:p-9 shadow-card flex flex-col justify-between gap-6">
-            <div className="space-y-3">
-              <span className="inline-block text-xs font-bold uppercase tracking-wider text-sage-dark bg-sage-light px-3 py-1 rounded-full">
-                Bản đồ chỉ đường
-              </span>
-              <h3 className="text-xl sm:text-2xl font-extrabold text-wood">
-                Tìm Tiệm Nhà Sóc trên Google Maps
-              </h3>
-              <p className="text-sm text-wood/75 leading-relaxed">
-                {contact.googleMapsEmbedNote}. Sau khi gắn link bản đồ thật, khách hàng chỉ cần
-                bấm một chạm là mở ngay chỉ đường đến xe trà.
-              </p>
-            </div>
-
-            <div className="rounded-2xl border-2 border-dashed border-wood-soft/40 bg-cream/75 p-6 text-center space-y-3">
-              <MapPin className="w-9 h-9 text-sage mx-auto" />
-              <p className="text-sm font-bold text-wood">
-                Khu vực bản đồ Google Maps (Placeholder)
-              </p>
-              <p className="text-xs text-wood-soft max-w-sm mx-auto">
-                Dán link Google Maps hoặc mã nhúng <code>iframe</code> của quán vào{' '}
-                <code>src/data/siteConfig.ts</code>.
-              </p>
+          {/* Right: Live Google Maps Card */}
+          <div className="lg:col-span-6 paper-surface rounded-3xl p-6 sm:p-7 shadow-card flex flex-col justify-between gap-4">
+            <div className="flex items-center justify-between flex-wrap gap-2">
+              <div>
+                <span className="inline-block text-xs font-bold uppercase tracking-wider text-sage-dark bg-sage-light px-3 py-1 rounded-full">
+                  Bản đồ chỉ đường
+                </span>
+                <h3 className="text-xl font-extrabold text-wood mt-2">
+                  Tìm Tiệm Nhà Sóc trên Google Maps
+                </h3>
+              </div>
               <a
                 href={contact.googleMapsUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-1.5 text-sm font-bold text-sage-dark hover:text-wood underline underline-offset-4 pt-1"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-sage-dark hover:text-wood underline underline-offset-4"
               >
-                <span>Mở Google Maps</span>
+                <span>Mở chỉ đường</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
+            </div>
+
+            <div className="rounded-2xl overflow-hidden border border-caramel bg-cream-dark h-[260px] sm:h-[300px]">
+              <iframe
+                title="Bản đồ Tiệm Nhà Sóc - 13/1A Tiền Lân 2, Xã Bà Điểm, TP. Hồ Chí Minh"
+                src={contact.googleMapsEmbedUrl}
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
             </div>
           </div>
         </div>

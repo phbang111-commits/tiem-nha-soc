@@ -235,7 +235,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
           </div>
 
           <p className="text-[11px] text-center text-wood-soft">
-            Link Zalo / SĐT có thể cập nhật nhanh trong <code>src/data/siteConfig.ts</code>.
+            Hotline / Zalo đặt nhanh: <strong>{SITE_CONFIG.contact.phoneDisplay}</strong> ({SITE_CONFIG.contact.openingHours})
           </p>
         </div>
       </div>
