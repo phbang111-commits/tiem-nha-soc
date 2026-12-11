@@ -15,7 +15,7 @@ export const SITE_CONFIG = {
   contact: {
     phoneDisplay: '0345 823 491',
     phoneHref: 'tel:0345823491',
-    facebookUrl: 'https://www.facebook.com/share/1A9ZdsdMdZ/?mibextid=wwXIfr',
+    facebookUrl: 'https://www.facebook.com/share/1F8U6Di2Pk/?mibextid=wwXIfr',
     facebookLabel: 'Fanpage Tiệm Nhà Sóc',
     shopeeFoodUrl: 'https://shopeefood.vn/',
     shopeeFoodLabel: 'Đặt trên ShopeeFood',
