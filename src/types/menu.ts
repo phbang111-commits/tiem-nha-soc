@@ -28,6 +28,7 @@ export interface ToppingItem {
   name: string;
   price: number; // VND
   unit?: string; // e.g., "3 viên"
+  image?: string;
 }
 
 export interface CartItem {

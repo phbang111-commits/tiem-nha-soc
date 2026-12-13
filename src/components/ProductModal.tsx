@@ -235,6 +235,13 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                       >
                         {checked && <Check className="w-3 h-3" />}
                       </span>
+                      {topping.image && (
+                        <img
+                          src={topping.image}
+                          alt={topping.name}
+                          className="w-7 h-7 rounded-md object-contain bg-[#FAF3E8] shrink-0"
+                        />
+                      )}
                       <span className="font-semibold truncate">{topping.name}</span>
                     </span>
                     <span className="font-bold text-sage-dark shrink-0">

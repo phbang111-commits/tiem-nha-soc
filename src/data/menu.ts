@@ -1,31 +1,5 @@
 import { CategoryId, MenuItem, ToppingItem } from '../types/menu';
 
-/**
- * HÌNH ẢNH MÓN UỐNG
- * Chủ quán có thể thay bằng ảnh chụp thật của quán trong thư mục /public/images/
- * (Ví dụ: '/images/tra-xoai-chanh-day.jpg') để hiển thị 100% ảnh thật miễn phí qua GitHub + Vercel.
- */
-const IMAGES = {
-  fruitTeaGold: '/images/tra-trai-cay-vang.jpg',
-  fruitTeaBerry: '/images/tra-dau.jpg',
-  fruitTeaTropical: '/images/cat-fruit-tea.jpg',
-  milkTeaClassic: '/images/tra-sua-truyen-thong.jpg',
-  milkTeaBrownSugar: '/images/sua-tuoi-tcdd.jpg',
-  milkTeaGreen: '/images/tra-sua-thai-xanh.jpg',
-  milkTeaRice: '/images/tra-sua-gao.jpg',
-  matchaLatte: '/images/matcha-latte.jpg',
-  matchaCream: '/images/matcha-latte-kem.jpg',
-  matchaMix: '/images/matcha-latte-mix.jpg',
-  hongTraFruit: '/images/tra-trai-cay-vang.jpg',
-  hongTraTopping: '/images/tra-sua-truyen-thong.jpg',
-  sodaBerry: '/images/tra-dau.jpg',
-  sodaGold: '/images/tra-trai-cay-vang.jpg',
-  yogurtStrawberry: '/images/sua-chua-dau.jpg',
-  yogurtBlueberry: '/images/sua-chua-viet-quat.jpg',
-  yogurtMango: '/images/sua-chua-xoai.jpg',
-  yogurtPassion: '/images/sua-chua-chanh-day.jpg',
-};
-
 export const HERO_IMAGE = '/images/hero-drinks.jpg';
 
 export const STORY_IMAGE =
@@ -50,7 +24,7 @@ export const MENU_CATEGORIES: CategoryMeta[] = [
 
 /**
  * THỰC ĐƠN CHÍNH THỨC TIỆM NHÀ SÓC
- * Đối chiếu trực tiếp từ bảng giá menu thực tế của quán.
+ * Đối chiếu trực tiếp từ bảng giá menu thực tế và bộ ảnh ly chính chủ của quán.
  */
 export const MENU_ITEMS: MenuItem[] = [
   // 1. TRÀ TRÁI CÂY TƯƠI
@@ -62,7 +36,7 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Bán chạy',
     shortDesc: 'Vị chua ngọt nhiệt đới hài hòa, thanh mát giải nhiệt.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-xoai-chanh-day.jpg',
   },
   {
     id: 'tra-mang-cau',
@@ -72,7 +46,7 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Yêu thích',
     shortDesc: 'Mãng cầu tươi chua dịu kết hợp nền trà thơm thanh.',
-    image: IMAGES.fruitTeaTropical,
+    image: '/images/tra-mang-cau.jpg',
   },
   {
     id: 'tra-khe',
@@ -80,7 +54,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 27000,
     shortDesc: 'Hương vị khế tươi mộc mạc, thanh mát dễ uống.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-khe.jpg',
   },
   {
     id: 'tra-thom',
@@ -88,7 +62,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 27000,
     shortDesc: 'Vị thơm chín ngọt dịu, quyện cùng vị trà mát lành.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-thom.jpg',
   },
   {
     id: 'tra-dac-thom',
@@ -96,7 +70,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 27000,
     shortDesc: 'Thơm ngọt thanh đi kèm hạt đác dẻo bùi vui miệng.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-dac-thom.jpg',
   },
   {
     id: 'tra-dao',
@@ -104,7 +78,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 25000,
     shortDesc: 'Hương đào thơm dịu quen thuộc, uống là mê.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-dao.jpg',
   },
   {
     id: 'tra-vai',
@@ -112,7 +86,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 27000,
     shortDesc: 'Trà thanh kết hợp vải ngâm mọng nước ngọt dịu.',
-    image: IMAGES.fruitTeaBerry,
+    image: '/images/tra-vai.jpg',
   },
   {
     id: 'tra-dau',
@@ -120,7 +94,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 30000,
     shortDesc: 'Dâu tươi đỏ mọng, chua ngọt cân bằng, thơm mát.',
-    image: IMAGES.fruitTeaBerry,
+    image: '/images/tra-dau.jpg',
   },
   {
     id: 'tra-luu',
@@ -128,7 +102,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'tra-trai-cay',
     price700ml: 27000,
     shortDesc: 'Sắc đỏ tươi tắn với vị lựu thanh nhẹ, sảng khoái.',
-    image: IMAGES.fruitTeaBerry,
+    image: '/images/tra-luu.jpg',
   },
   {
     id: 'tra-vai-luu',
@@ -137,7 +111,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     badge: 'Món mới',
     shortDesc: 'Sự kết hợp tươi mát giữa vị ngọt của vải và thanh dịu của lựu.',
-    image: IMAGES.fruitTeaBerry,
+    image: '/images/tra-vai-luu.jpg',
   },
   {
     id: 'tra-quyt',
@@ -146,7 +120,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     badge: 'Món mới',
     shortDesc: 'Hương quýt tươi thơm lừng, chua ngọt dịu nhẹ mỗi ngày.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/tra-quyt.jpg',
   },
 
   // 2. TRÀ SỮA (700ml | 1 Lít)
@@ -157,7 +131,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 20000,
     price1L: 30000,
     shortDesc: 'Đậm vị trà, béo thơm vị sữa, công thức quen thuộc nhà Sóc.',
-    image: IMAGES.milkTeaClassic,
+    image: '/images/tra-sua-truyen-thong.jpg',
   },
   {
     id: 'tra-sua-truyen-thong-full-topping',
@@ -168,7 +142,7 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Best Seller',
     shortDesc: 'Ly trà sữa đậm đà đi kèm đầy đủ topping nhai cực đã.',
-    image: IMAGES.milkTeaClassic,
+    image: '/images/tra-sua-truyen-thong.jpg',
   },
   {
     id: 'tra-sua-thai-xanh',
@@ -177,7 +151,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 22000,
     price1L: 32000,
     shortDesc: 'Hương trà Thái xanh thơm đặc trưng, ngọt béo vừa phải.',
-    image: IMAGES.milkTeaGreen,
+    image: '/images/tra-sua-thai-xanh.jpg',
   },
   {
     id: 'tra-sua-thai-xanh-full-topping',
@@ -186,7 +160,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     price1L: 37000,
     shortDesc: 'Trà sữa Thái xanh mát lành kết hợp trọn bộ topping hấp dẫn.',
-    image: IMAGES.milkTeaGreen,
+    image: '/images/tra-sua-thai-xanh.jpg',
   },
   {
     id: 'tra-sua-gao',
@@ -195,7 +169,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     price1L: 32000,
     shortDesc: 'Thơm thoang thoảng hương gạo rang, bùi béo nhẹ nhàng.',
-    image: IMAGES.milkTeaRice,
+    image: '/images/tra-sua-gao.jpg',
   },
   {
     id: 'luc-tra-sua',
@@ -204,7 +178,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 22000,
     price1L: 30000,
     shortDesc: 'Nền lục trà thanh tao hòa quyện lớp sữa mịn màng.',
-    image: IMAGES.milkTeaClassic,
+    image: '/images/tra-sua-truyen-thong.jpg',
   },
   {
     id: 'luc-tra-sua-full-topping',
@@ -213,7 +187,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     price1L: 37000,
     shortDesc: 'Lục trà sữa thơm thanh cùng nhiều loại topping phong phú.',
-    image: IMAGES.milkTeaClassic,
+    image: '/images/tra-sua-truyen-thong.jpg',
   },
   {
     id: 'sua-tuoi-tran-chau-duong-den',
@@ -224,7 +198,7 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Yêu thích',
     shortDesc: 'Sữa tươi mát lạnh hòa cùng trân châu đường đen dẻo thơm.',
-    image: IMAGES.milkTeaBrownSugar,
+    image: '/images/sua-tuoi-tcdd.jpg',
   },
   {
     id: 'tra-sua-tran-chau-kem-trung',
@@ -233,7 +207,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Lớp kem trứng sánh mịn béo ngậy phủ trên trà sữa trân châu.',
-    image: IMAGES.milkTeaClassic,
+    image: '/images/hong-tra-tran-chau.jpg',
   },
   {
     id: 'luc-tra-sua-xoai',
@@ -243,7 +217,7 @@ export const MENU_ITEMS: MenuItem[] = [
     sizeNote: 'Size 700ml',
     badge: 'Món mới',
     shortDesc: 'Lục trà sữa béo nhẹ hòa quyện vị xoài chín thơm ngọt.',
-    image: IMAGES.fruitTeaGold,
+    image: '/images/luc-tra-sua-xoai.jpg',
   },
 
   // 3. MATCHA / LATTE (Chỉ có size 700ml)
@@ -254,7 +228,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Matcha thanh thơm kết hợp sữa tươi mịn màng, dễ uống.',
-    image: IMAGES.matchaLatte,
+    image: '/images/matcha-latte-goc.jpg',
   },
   {
     id: 'matcha-latte-kem-muoi',
@@ -265,7 +239,7 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Bán chạy',
     shortDesc: 'Matcha đậm vị phủ lớp kem muối mặn ngọt béo ngậy.',
-    image: IMAGES.matchaCream,
+    image: '/images/matcha-latte-kem-muoi.jpg',
   },
   {
     id: 'matcha-latte-dau',
@@ -274,7 +248,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Tầng dâu tươi chua ngọt hòa quyện cùng matcha thơm dịu.',
-    image: IMAGES.matchaMix,
+    image: '/images/matcha-latte-dau.jpg',
   },
   {
     id: 'matcha-latte-xoai',
@@ -283,7 +257,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Vị xoài ngọt thanh kết hợp tinh tế với lớp matcha latte.',
-    image: IMAGES.matchaMix,
+    image: '/images/matcha-latte-xoai.jpg',
   },
   {
     id: 'matcha-latte-viet-quat',
@@ -292,7 +266,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Việt quất thơm dịu tạo điểm nhấn thú vị cho ly matcha latte.',
-    image: IMAGES.matchaLatte,
+    image: '/images/matcha-latte.jpg',
   },
 
   // 4. HỒNG TRÀ
@@ -303,7 +277,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 20000,
     price1L: 25000,
     shortDesc: 'Hồng trà đậm vị pha cùng tắc tươi giải khát tức thì.',
-    image: IMAGES.hongTraFruit,
+    image: '/images/hong-tra-tac.jpg',
   },
   {
     id: 'hong-tra-tran-chau',
@@ -312,7 +286,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 17000,
     price1L: 25000,
     shortDesc: 'Hồng trà thanh ngọt kết hợp trân châu dai mềm.',
-    image: IMAGES.hongTraTopping,
+    image: '/images/hong-tra-tran-chau.jpg',
   },
   {
     id: 'hong-tra-5-loai-topping',
@@ -322,7 +296,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price1L: 30000,
     badge: 'Đầy ắp',
     shortDesc: 'Hồng trà mát lạnh đi kèm 5 loại topping đa dạng.',
-    image: IMAGES.hongTraTopping,
+    image: '/images/hong-tra-5-topping.jpg',
   },
   {
     id: 'hong-tra-tran-chau-kem-cheese',
@@ -331,7 +305,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 27000,
     sizeNote: 'Size 700ml',
     shortDesc: 'Hồng trà trân châu phủ lớp kem cheese mặn béo mịn màng.',
-    image: IMAGES.hongTraTopping,
+    image: '/images/hong-tra-tran-chau.jpg',
   },
   {
     id: 'hong-tra-cu-nang',
@@ -341,7 +315,7 @@ export const MENU_ITEMS: MenuItem[] = [
     sizeNote: 'Size 700ml',
     badge: 'Món mới',
     shortDesc: 'Hồng trà thanh mát thêm củ năng giòn sần sật vui miệng.',
-    image: IMAGES.hongTraFruit,
+    image: '/images/soda-vai.jpg',
   },
 
   // 5. SODA (Chỉ có size 700ml)
@@ -352,7 +326,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Soda có ga mát lạnh quyện hương dâu ngọt dịu.',
-    image: IMAGES.sodaBerry,
+    image: '/images/soda-dau.jpg',
   },
   {
     id: 'soda-viet-quat',
@@ -361,7 +335,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Sảng khoái bùng vị với soda việt quất mát lạnh.',
-    image: IMAGES.sodaBerry,
+    image: '/images/soda-viet-quat.jpg',
   },
   {
     id: 'soda-xoai',
@@ -370,7 +344,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Vị xoài nhiệt đới kết hợp bọt ga tươi mát.',
-    image: IMAGES.sodaGold,
+    image: '/images/soda-xoai.jpg',
   },
   {
     id: 'soda-dao',
@@ -379,7 +353,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Soda đào thơm dịu, nhẹ nhàng cho ngày nắng.',
-    image: IMAGES.sodaGold,
+    image: '/images/soda-dao.jpg',
   },
   {
     id: 'soda-vai',
@@ -388,7 +362,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 25000,
     sizeNote: 'Chỉ có size 700ml',
     shortDesc: 'Hương vải thanh ngọt hòa cùng soda mát lạnh.',
-    image: IMAGES.sodaBerry,
+    image: '/images/soda-vai.jpg',
   },
 
   // 6. SỮA CHUA (700ml)
@@ -399,7 +373,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Size 700ml',
     shortDesc: 'Sữa chua sánh mịn quyện sốt dâu chua ngọt tươi tắn.',
-    image: IMAGES.yogurtStrawberry,
+    image: '/images/sua-chua-dau.jpg',
   },
   {
     id: 'sua-chua-viet-quat',
@@ -408,7 +382,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Size 700ml',
     shortDesc: 'Sữa chua mát lạnh cùng hương việt quất thơm dịu.',
-    image: IMAGES.yogurtBlueberry,
+    image: '/images/sua-chua-viet-quat.jpg',
   },
   {
     id: 'sua-chua-xoai',
@@ -417,7 +391,7 @@ export const MENU_ITEMS: MenuItem[] = [
     price700ml: 30000,
     sizeNote: 'Size 700ml',
     shortDesc: 'Vị xoài chín thơm ngọt kết hợp sữa chua dịu nhẹ.',
-    image: IMAGES.yogurtMango,
+    image: '/images/sua-chua-xoai.jpg',
   },
   {
     id: 'sua-chua-chanh-day-hat-dac',
@@ -428,29 +402,84 @@ export const MENU_ITEMS: MenuItem[] = [
     featured: true,
     badge: 'Nên thử',
     shortDesc: 'Chanh dây chua thanh, sữa chua mịn và hạt đác dẻo bùi.',
-    image: IMAGES.yogurtPassion,
+    image: '/images/sua-chua-chanh-day.jpg',
   },
 ];
 
 /**
- * DANH SÁCH 15 LOẠI TOPPING THEO MENU NHÀ SÓC
+ * DANH SÁCH 15 LOẠI TOPPING THEO MENU NHÀ SÓC (KÈM ẢNH THẬT TỪNG LOẠI)
  */
 export const TOPPING_ITEMS: ToppingItem[] = [
-  { id: 'tran-chau', name: 'Trân châu', price: 5000 },
-  { id: 'tran-chau-khong-lo', name: 'Trân châu khổng lồ', price: 7000 },
-  { id: 'tran-chau-trang', name: 'Trân châu trắng', price: 5000 },
-  { id: 'tc-hoang-kim', name: 'Trân châu hoàng kim', price: 5000 },
-  { id: 'pho-mai-vien', name: 'Phô mai viên', price: 5000, unit: '3 viên' },
-  { id: 'khuc-bach-trang', name: 'Khúc bạch trắng', price: 10000, unit: '3 viên' },
-  { id: 'khuc-bach-pho-mai-tuoi', name: 'Khúc bạch phô mai tươi', price: 10000, unit: '3 viên' },
-  { id: 'pudding-trung', name: 'Pudding trứng', price: 7000, unit: '3 viên' },
-  { id: 'pudding-socola', name: 'Pudding socola', price: 7000, unit: '3 viên' },
-  { id: 'cu-nang', name: 'Củ năng', price: 7000 },
-  { id: 'rau-cau-ca-phe', name: 'Rau câu cà phê', price: 5000 },
-  { id: 'kem-cheese', name: 'Kem cheese', price: 10000 },
-  { id: 'kem-trung', name: 'Kem trứng', price: 10000 },
-  { id: 'kem-muoi', name: 'Kem muối', price: 7000 },
-  { id: 'trai-cay-them', name: 'Trái cây thêm', price: 7000 },
+  { id: 'tran-chau', name: 'Trân châu', price: 5000, image: '/images/top-tran-chau.jpg' },
+  {
+    id: 'tran-chau-khong-lo',
+    name: 'Trân châu khổng lồ',
+    price: 7000,
+    image: '/images/top-tran-chau-khong-lo.jpg',
+  },
+  {
+    id: 'tran-chau-trang',
+    name: 'Trân châu trắng',
+    price: 5000,
+    image: '/images/top-tran-chau-trang.jpg',
+  },
+  {
+    id: 'tc-hoang-kim',
+    name: 'Trân châu hoàng kim',
+    price: 5000,
+    image: '/images/top-tc-hoang-kim.jpg',
+  },
+  {
+    id: 'pho-mai-vien',
+    name: 'Phô mai viên',
+    price: 5000,
+    unit: '3 viên',
+    image: '/images/top-pho-mai-vien.jpg',
+  },
+  {
+    id: 'khuc-bach-trang',
+    name: 'Khúc bạch trắng',
+    price: 10000,
+    unit: '3 viên',
+    image: '/images/top-khuc-bach-trang.jpg',
+  },
+  {
+    id: 'khuc-bach-pho-mai-tuoi',
+    name: 'Khúc bạch phô mai tươi',
+    price: 10000,
+    unit: '3 viên',
+    image: '/images/top-khuc-bach-pho-mai.jpg',
+  },
+  {
+    id: 'pudding-trung',
+    name: 'Pudding trứng',
+    price: 7000,
+    unit: '3 viên',
+    image: '/images/top-pudding-trung.jpg',
+  },
+  {
+    id: 'pudding-socola',
+    name: 'Pudding socola',
+    price: 7000,
+    unit: '3 viên',
+    image: '/images/top-pudding-socola.jpg',
+  },
+  { id: 'cu-nang', name: 'Củ năng', price: 7000, image: '/images/top-cu-nang.jpg' },
+  {
+    id: 'rau-cau-ca-phe',
+    name: 'Rau câu cà phê',
+    price: 5000,
+    image: '/images/top-rau-cau-ca-phe.jpg',
+  },
+  { id: 'kem-cheese', name: 'Kem cheese', price: 10000, image: '/images/top-kem-cheese.jpg' },
+  { id: 'kem-trung', name: 'Kem trứng', price: 10000, image: '/images/top-kem-trung.jpg' },
+  { id: 'kem-muoi', name: 'Kem muối', price: 7000, image: '/images/top-kem-muoi.jpg' },
+  {
+    id: 'trai-cay-them',
+    name: 'Trái cây thêm',
+    price: 7000,
+    image: '/images/top-trai-cay-them.jpg',
+  },
 ];
 
 export function formatVnd(amount: number): string {

@@ -190,12 +190,20 @@ export const FullMenu: React.FC<FullMenuProps> = ({ onSelectProduct }) => {
               {filteredToppings.map((topping) => (
                 <div
                   key={topping.id}
-                  className="paper-surface rounded-2xl p-4 text-center hover:border-sage/50 transition-colors"
+                  className="paper-surface rounded-2xl p-3.5 text-center hover:border-sage/50 transition-colors flex flex-col items-center"
                 >
+                  {topping.image && (
+                    <img
+                      src={topping.image}
+                      alt={topping.name}
+                      loading="lazy"
+                      className="w-20 h-20 rounded-xl object-contain bg-[#FAF3E8] mb-2.5 border border-wood-soft/10"
+                    />
+                  )}
                   <p className="text-sm font-bold text-wood leading-snug">
                     {topping.name}
                   </p>
-                  <p className="text-base font-extrabold text-price mt-1.5">
+                  <p className="text-base font-extrabold text-price mt-1">
                     {formatVnd(topping.price)}
                     {topping.unit && (
                       <span className="text-xs font-medium text-wood-soft">
