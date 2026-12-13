@@ -54,50 +54,60 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
                 {SITE_CONFIG.heroSubheadline}
               </p>
 
-              {/* White Highlight Strip with dark brown left accent (matching reference style) */}
-              <div className="bg-white rounded-2xl p-4 border border-caramel border-l-4 border-l-sage shadow-card flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <p className="text-sm font-extrabold text-wood">
-                    Giá dễ thương chỉ từ 17.000đ – 37.000đ
-                  </p>
-                  <p className="text-xs text-wood-soft mt-0.5">
-                    40+ món trà trái cây tươi, trà sữa 700ml &amp; 1 Lít, cùng 15 loại topping.
-                  </p>
+              {/* Left Price/Menu Card — unified brown doodle frame */}
+              <div className="doodle-grid-bg rounded-[1.5rem] p-1.5 border-2 border-[#8C5E3C] shadow-[5px_5px_0px_#EBD6C0]">
+                <div className="rounded-[1.15rem] border-2 border-dashed border-[#B58B64]/75 p-4 flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p className="text-sm font-extrabold text-wood">
+                      Giá dễ thương chỉ từ 17.000đ – 37.000đ
+                    </p>
+                    <p className="text-xs text-wood-soft mt-0.5">
+                      40+ món trà trái cây tươi, trà sữa 700ml &amp; 1 Lít, cùng 15 loại topping.
+                    </p>
+                  </div>
+                  <a
+                    href="#thuc-don"
+                    className="inline-flex items-center gap-1.5 bg-sage hover:bg-sage-dark text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-colors"
+                  >
+                    <span>Xem thực đơn</span>
+                    <ArrowDownRight className="w-4 h-4" />
+                  </a>
                 </div>
-                <a
-                  href="#thuc-don"
-                  className="inline-flex items-center gap-1.5 bg-sage hover:bg-sage-dark text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-colors"
-                >
-                  <span>Xem thực đơn</span>
-                  <ArrowDownRight className="w-4 h-4" />
-                </a>
               </div>
             </div>
 
-            {/* Right Sage Green Card */}
-            <div className="lg:col-span-5 bg-sage-dark text-white rounded-3xl p-6 shadow-soft space-y-4">
-              <div className="bg-white/12 rounded-2xl p-4 text-center space-y-1">
-                <p className="text-xs font-semibold uppercase tracking-wider text-sage-light">
-                  Tiệm Nhà Sóc
-                </p>
-                <p className="text-lg font-extrabold text-white">
-                  Trà Trái Cây Tươi &amp; Trà Sữa
-                </p>
-              </div>
+            {/* Right Card — unified brown doodle frame */}
+            <div className="lg:col-span-5 doodle-grid-bg rounded-[1.5rem] p-2 border-2 border-[#8C5E3C] shadow-[5px_5px_0px_#EBD6C0]">
+              <div className="rounded-[1.15rem] border-2 border-dashed border-[#B58B64]/75 p-5 sm:p-6 space-y-4">
+                <div className="bg-[#F6ECE1]/90 border border-[#EBD6C0] rounded-2xl p-4 text-center space-y-1">
+                  <p className="text-xs font-bold uppercase tracking-wider text-sage">
+                    Tiệm Nhà Sóc
+                  </p>
+                  <p className="text-lg font-extrabold text-wood">
+                    Trà Trái Cây Tươi &amp; Trà Sữa
+                  </p>
+                </div>
 
-              <div className="flex flex-wrap justify-center gap-2 text-xs font-semibold">
-                <span className="bg-white/15 px-3 py-1.5 rounded-full">Size 700ml &amp; 1 Lít</span>
-                <span className="bg-white/15 px-3 py-1.5 rounded-full">15 loại Topping</span>
-                <span className="bg-white/15 px-3 py-1.5 rounded-full">Pha mới mỗi ly</span>
-              </div>
+                <div className="flex flex-wrap justify-center gap-2 text-xs font-semibold text-wood">
+                  <span className="bg-white border border-[#B58B64]/50 px-3 py-1.5 rounded-full">
+                    Size 700ml &amp; 1 Lít
+                  </span>
+                  <span className="bg-white border border-[#B58B64]/50 px-3 py-1.5 rounded-full">
+                    15 loại Topping
+                  </span>
+                  <span className="bg-white border border-[#B58B64]/50 px-3 py-1.5 rounded-full">
+                    Pha mới mỗi ly
+                  </span>
+                </div>
 
-              <button
-                type="button"
-                onClick={onOrderNow}
-                className="w-full bg-white hover:bg-sage-light text-sage-dark font-bold text-sm py-3 px-5 rounded-xl transition-colors"
-              >
-                Đặt món ngay
-              </button>
+                <button
+                  type="button"
+                  onClick={onOrderNow}
+                  className="w-full bg-sage hover:bg-sage-dark text-white font-bold text-sm py-3 px-5 rounded-xl transition-colors"
+                >
+                  Đặt món ngay
+                </button>
+              </div>
             </div>
           </div>
         </div>
