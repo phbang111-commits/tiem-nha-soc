@@ -2,8 +2,7 @@ import { CategoryId, MenuItem, ToppingItem } from '../types/menu';
 
 export const HERO_IMAGE = '/images/hero-drinks.jpg';
 
-export const STORY_IMAGE =
-  'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80';
+export const STORY_IMAGE = '/images/xe-nha-soc.png';
 
 export interface CategoryMeta {
   id: CategoryId;
