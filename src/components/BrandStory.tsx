@@ -1,32 +1,51 @@
 import React from 'react';
-import { Citrus, Coffee, HeartHandshake, Smile } from 'lucide-react';
 import { STORY_IMAGE } from '../data/menu';
 import { BotanicalSprig, MascotAvatar } from './BrandArt';
 
 const HIGHLIGHTS = [
   {
-    icon: Citrus,
+    iconImg: '/images/icon-cam.jpg',
+    iconAlt: 'Minh họa lát cam tươi',
     title: 'Trái cây tươi mát',
     description:
       'Những ly trà xoài chanh dây, mãng cầu, dâu, vải, quýt tươi được chuẩn bị gọn gàng để giữ vị thanh mát tự nhiên.',
+    outerBorder: 'border-[#E09145]',
+    innerBorder: 'border-[#E09145]/60',
+    shadowColor: 'shadow-[5px_5px_0px_#FAD9B8]',
+    badgeBg: 'border-[#E09145]/70',
   },
   {
-    icon: Coffee,
+    iconImg: '/images/icon-nho.jpg',
+    iconAlt: 'Minh họa chùm nho',
     title: 'Thực đơn phong phú',
     description:
       'Đủ lựa chọn từ trà trái cây, trà sữa 700ml & 1 Lít, matcha latte, hồng trà, soda, sữa chua đến 15 loại topping.',
+    outerBorder: 'border-[#A688C4]',
+    innerBorder: 'border-[#A688C4]/60',
+    shadowColor: 'shadow-[5px_5px_0px_#E6D9F2]',
+    badgeBg: 'border-[#A688C4]/70',
   },
   {
-    icon: Smile,
+    iconImg: '/images/icon-dao.jpg',
+    iconAlt: 'Minh họa trái đào',
     title: 'Dễ uống mỗi ngày',
     description:
       'Hương vị hài hòa, giá cả gần gũi chỉ từ 17.000đ, hợp gu học sinh, sinh viên và dân văn phòng.',
+    outerBorder: 'border-[#E38D9B]',
+    innerBorder: 'border-[#E38D9B]/60',
+    shadowColor: 'shadow-[5px_5px_0px_#FADADD]',
+    badgeBg: 'border-[#E38D9B]/70',
   },
   {
-    icon: HeartHandshake,
+    iconImg: '/images/icon-chanh.jpg',
+    iconAlt: 'Minh họa chanh vàng',
     title: 'Phục vụ thân thiện',
     description:
       'Từng ly nước được pha chế cẩn thận theo đúng độ ngọt, lượng đá bạn thích với nụ cười ấm áp tại xe trà Nhà Sóc.',
+    outerBorder: 'border-[#DFB43B]',
+    innerBorder: 'border-[#DFB43B]/65',
+    shadowColor: 'shadow-[5px_5px_0px_#F9EBB8]',
+    badgeBg: 'border-[#DFB43B]/75',
   },
 ];
 
@@ -86,25 +105,34 @@ export const BrandStory: React.FC = () => {
           </div>
         </div>
 
-        {/* Brand Highlights */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-4">
-          {HIGHLIGHTS.map((item) => {
-            const Icon = item.icon;
-            return (
+        {/* Brand Highlights with Hand-Drawn Fruit Frames */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4">
+          {HIGHLIGHTS.map((item) => (
+            <div
+              key={item.title}
+              className={`relative doodle-grid-bg rounded-[1.5rem] p-2 border-2 ${item.outerBorder} ${item.shadowColor} hover:-translate-y-1 transition-transform`}
+            >
+              {/* Inner dashed doodle frame */}
               <div
-                key={item.title}
-                className="paper-surface rounded-3xl p-6 shadow-card hover:-translate-y-0.5 transition-transform"
+                className={`h-full rounded-[1.15rem] border-2 border-dashed ${item.innerBorder} p-4 sm:p-5 flex flex-col`}
               >
-                <div className="w-11 h-11 rounded-2xl bg-sage-light text-sage-dark flex items-center justify-center mb-4">
-                  <Icon className="w-5 h-5" />
+                <div
+                  className={`w-14 h-14 rounded-2xl overflow-hidden bg-white border-2 ${item.badgeBg} p-1 shadow-xs mb-3.5 flex items-center justify-center`}
+                >
+                  <img
+                    src={item.iconImg}
+                    alt={item.iconAlt}
+                    loading="lazy"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
                 <h3 className="text-base font-extrabold text-wood">{item.title}</h3>
-                <p className="text-sm text-wood/75 mt-2 leading-relaxed">
+                <p className="text-sm text-wood/80 mt-2 leading-relaxed">
                   {item.description}
                 </p>
               </div>
-            );
-          })}
+            </div>
+          ))}
         </div>
       </div>
     </section>
