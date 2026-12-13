@@ -9,7 +9,7 @@ export const ContactSection: React.FC = () => {
   return (
     <section
       id="lien-he"
-      className="py-16 sm:py-24 bg-cream-dark/45 border-t border-caramel/70"
+      className="py-16 sm:py-24 bg-[#FBF6EE]/70 border-t border-caramel/70"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">

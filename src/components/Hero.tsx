@@ -12,15 +12,15 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
   return (
     <section id="trang-chu" className="relative overflow-hidden">
       {/* Full-width Flagship Banner right below Header */}
-      <div className="relative w-full bg-[#FFF3E2] border-b border-caramel">
+      <div className="relative w-full bg-[#FBF6EE] border-b border-caramel">
         <div className="max-w-6xl mx-auto relative">
           {/* Soft side fades so the banner blends seamlessly across wide screens */}
           <div
-            className="hidden xl:block pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#FFF3E2] to-transparent z-10"
+            className="hidden xl:block pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#FBF6EE] to-transparent z-10"
             aria-hidden="true"
           />
           <div
-            className="hidden xl:block pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#FFF3E2] to-transparent z-10"
+            className="hidden xl:block pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-[#FBF6EE] to-transparent z-10"
             aria-hidden="true"
           />
 
@@ -33,7 +33,7 @@ export const Hero: React.FC<HeroProps> = ({ onOrderNow }) => {
       </div>
 
       {/* Overlapping Welcome & CTA Bar */}
-      <div className="bg-gradient-to-br from-[#FFF7EB] via-[#FCEBD5] to-[#F7DEC0] pb-14 sm:pb-16 pt-8 sm:pt-10 border-b border-caramel">
+      <div className="bg-gradient-to-b from-[#FBF6EE] to-white pb-14 sm:pb-16 pt-8 sm:pt-10 border-b border-caramel/70">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
             {/* Left Heading + White Promo Callout */}

@@ -37,7 +37,7 @@ export const BrandStory: React.FC = () => {
   return (
     <section
       id="ve-nha-soc"
-      className="py-16 sm:py-24 bg-cream border-y border-caramel/70"
+      className="py-16 sm:py-24 bg-white border-y border-caramel/70"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
         {/* Story Split */}

@@ -5,27 +5,27 @@
 @layer base {
   html {
     font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
-    background-color: #fff7eb;
-    color: #4a2912;
+    background-color: #ffffff;
+    color: #3e2412;
     scroll-behavior: smooth;
   }
 
   body {
-    background-color: #fff7eb;
+    background-color: #ffffff;
   }
 }
 
 @layer utilities {
   .paper-surface {
-    background-color: #fffdf9;
-    border: 1px solid #f0d5b6;
+    background-color: #ffffff;
+    border: 1px solid #eadccb;
   }
 
   .doodle-grid-bg {
-    background-color: #fffbf4;
+    background-color: #fffdf9;
     background-image:
-      linear-gradient(to right, rgba(217, 119, 36, 0.09) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(217, 119, 36, 0.09) 1px, transparent 1px);
+      linear-gradient(to right, rgba(125, 96, 75, 0.08) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(125, 96, 75, 0.08) 1px, transparent 1px);
     background-size: 18px 18px;
   }
 }
